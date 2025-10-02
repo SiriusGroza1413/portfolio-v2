@@ -28,6 +28,7 @@ const Navbar = () => {
         <ul className="flex gap-6 text-md">
           <li><a href="#home" className="hover:text-cyan-400 font-outfit">Home</a></li>
           <li><a href="#about" className="hover:text-cyan-400 font-outfit">About Me</a></li>
+          <li><a href="#technologies" className="hover:text-cyan-400 font-outfit">Stack</a></li>
           <li><a href="#projects" className="hover:text-cyan-400 font-outfit">Projects</a></li>
         </ul>
         <div className="flex gap-4">

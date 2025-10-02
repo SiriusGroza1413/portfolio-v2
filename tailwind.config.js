@@ -34,9 +34,14 @@ export default {
             filter: 'none',
           },
         },
+        scroll: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" }
+        },
       },
       animation: {
         flicker: 'flicker 8s infinite',
+        scroll: "scroll 20s linear infinite",
       },
     }
   },

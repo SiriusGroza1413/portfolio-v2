@@ -1,6 +1,5 @@
 import { motion } from "framer-motion"
 import DevRoom from "../assets/videos/PinDown.io_1755298224.mp4"
-import ReactPlayer from "react-player"
 
 const Home = () => {
   return (
@@ -10,15 +9,13 @@ const Home = () => {
     >
       {/* Video de fondo */}
       <div className="absolute inset-0 z-10">
-        <ReactPlayer
+        <video
           src={DevRoom}
-          playing
+          autoPlay
           loop
           muted
-          controls={false}
-          width="100%"
-          height="100%"
-          style={{ position: "absolute", top: 0, left: 0, objectFit: "cover" }}
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/50" />
       </div>
@@ -35,36 +32,7 @@ const Home = () => {
           </h1>
           <div className="flex flex-col mt-6 max-w-lg text-gray-medium">
             <p className="mt-4 text-2xl font-poppins">
-              FRONTEND DEVELOPER WITH{" "}
-              <span
-                className="font-bold"
-                style={{
-                  color: "#61DAFB",
-                  textShadow: "0 0 8px #61DAFB, 0 0 16px #61DAFB"
-                }}
-              >
-                REACT
-              </span>
-              /
-              <span
-                className="font-bold"
-                style={{
-                  color: "#3178C6",
-                  textShadow: "0 0 8px #3178C6, 0 0 16px #3178C6"
-                }}
-              >
-                TYPESCRIPT,
-              </span>{" "}
-              <span
-                className="font-bold"
-                style={{
-                  color: "#42B883",
-                  textShadow: "0 0 8px #42B883, 0 0 16px #42B883"
-                }}
-              >
-                VUE
-              </span>{" "}
-              and{" "}
+              AND I {" "}
               <span
                 className="font-bold"
                 style={{
@@ -72,9 +40,28 @@ const Home = () => {
                   textShadow: "0 0 8px #DD0031, 0 0 16px #DD0031"
                 }}
               >
-                ANGULAR
+              TURN {" "}
               </span>
-              .
+              PIXELS {" "}
+              <span
+                className="font-bold"
+                style={{
+                  color: "#3178C6",
+                  textShadow: "0 0 8px #3178C6, 0 0 16px #3178C6"
+                }}
+              >
+                INTO {" "}
+              </span>
+              DIGITAL {" "}
+              <span
+                className="font-bold"
+                style={{
+                  color: "#42B883",
+                  textShadow: "0 0 8px #42B883, 0 0 16px #42B883"
+                }}
+              >
+                EXPERIENCIES
+              </span>.
             </p>
           </div>
         </motion.div>

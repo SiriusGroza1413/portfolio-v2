@@ -1,10 +1,11 @@
+/// <reference types="vite-plugin-svgr/client" />
 import { useEffect, useState } from "react";
 import { FaArrowUp } from "react-icons/fa";
 import Navbar from './components/navbar';
 import About from './sections/about';
 import Home from './sections/home';
-import Music from './sections/music';
 import Projects from './sections/projects';
+import Technologies from "./sections/technologies";
 
 function App() {
   const [showArrow, setShowArrow] = useState(false);
@@ -30,8 +31,8 @@ function App() {
       <main>
         <Home />
         <About />
+        <Technologies />
         <Projects />
-        <Music />
       </main>
       {/* Flecha flotante */}
       {showArrow && (
